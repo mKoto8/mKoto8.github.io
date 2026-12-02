@@ -1,4 +1,9 @@
 url: "https://mkoto8.github.io"
-baseurl: mKoto8.github.io
+baseurl: ""
 plugins:
   - jekyll-sitemap
+defaults:
+  - scope:
+      path: "google*.html"
+    values:
+      sitemap: false
