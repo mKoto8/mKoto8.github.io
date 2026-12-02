@@ -1,4 +1,4 @@
 url: "https://mkoto8.github.io"
-baseurl: 
+baseurl: mKoto8.github.io
 plugins:
   - jekyll-sitemap
