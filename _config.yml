@@ -1,2 +1,4 @@
+url: "https://mkoto8.github.io"
+baseurl: 
 plugins:
   - jekyll-sitemap
